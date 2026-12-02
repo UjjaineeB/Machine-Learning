@@ -1,0 +1,14 @@
+column,mean,median,min,max
+age,21.68,22.0,18,25
+monthly_income,1020.65,1021.0,501,1500
+financial_aid,504.77,513.0,0,1000
+tuition,4520.4,4547.5,3003,6000
+housing,696.01,704.5,401,1000
+food,252.64,255.0,100,400
+transportation,124.64,123.0,50,200
+books_supplies,174.76,175.0,50,300
+entertainment,84.81,86.0,20,150
+personal_care,60.7,62.0,20,100
+technology,178.3,178.0,50,300
+health_wellness,114.31,115.0,30,200
+miscellaneous,108.91,110.0,20,200
